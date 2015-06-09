@@ -1,38 +1,48 @@
-# Permissions
-The XtremeIsland commands are controlled by the `xis.command` permission.
+The XtremeIsland commands are controlled by the `xis.*` permission.
 
-# Commands
-To see help on the commands for XtremeIsland, enter the command `/xis` or `/xisland`.
+## Help
+See help for the xis commands.
+* Permission: `xis.command`
+* Command: `\xis`
 
-## XIS Go
-Entering `/xis go` or `/xis g` will take you to your island.
+## Go
+Go from the normal world to your XtremeIsland.
+* Permission: `xis.command.go`
+* Command: `/xis go`, `/xis g`
 
-## XIS Exit
-When you are ready to take a break, use `/xis exit` or `/xis e` and it will return you to exactly
-where you were before.
+## Exit
+When you are ready to take a break, use exit and it will return you to exactly where you were before in the normal world.
+* Permission: `xis.command.exit`
+* Command: `/xis exit`, `/xis e`
 
-## XIS Challenges
-While in XtremeIsland you can execute `/xis challenges` or `/xis c` and this will pull up a
-graphical menu of challenges for you to complete. Some of these challenges are based on things on
-your island (within 10 blocks of you) and some will consume items in your inventory. When you mouse
-over each it will display what it requires and what the rewards are.
+## Challenges
+While in XtremeIsland you can pull up a graphical menu of challenges for you to complete. Some of these challenges are based on things on your island (within 10 blocks of you) and some will consume items in your inventory. When you mouse over each it will display what it requires and what the rewards are.
 
 The challenges are color coded:
-
 * Green challenges are ones that are currently available.
 * Blue challenges are repeatable and usually offer reduced rewards.
 * Gray challenges are not available.
 
-The challenges are organized into levels, which will be relevant in the future.
+Challenge control:
+* Permission: `xis.command.challenge`
+* Command: `/xis challenge`, `/xis c`
 
-## XIS List
-You can use the command `/xis listplayers` or `/xis l` to show who's playing right now.
+## List Players
+Show who's playing right now.
+* Permission: `xis.command.list`
+* Command: `/xis listplayers`, `/xis l`
 
-## XIS Top Scores
-You can use the command `/xis topscores` or `/xis t` to show the all-time top scores for all players.
+## Top Scores
+Show the all-time top scores for all players.
+* Permission: `xis.command.top`
+* Command: `/xis topscores`, `/xis t`
 
-## XIS Practice
-You can use the command `/xis practice` to go into point-less mode. You won't gain points or lose your island if you die. Your health will recover. To return to normal you will have to execute `/xis restart` which will restart your island.
+## Practice
+Go into point-less practice mode. You won't gain points or lose your island if you die. Health will recover normally. You have access to `/home` and `/sethome`. To return to normal XIS you will have to execute a restart which will clear your island.
+* Permission: `xis.command.practice`
+* Command: `/xis practice`
 
-## XIS Restart
-You can use the command `/xis restart` to restart your island from the beginning.
+## Restart
+Restart your XtremeIsland from the beginning and reset your score.
+* Permission: `xis.command.restart`
+* Command: `/xis restart`
