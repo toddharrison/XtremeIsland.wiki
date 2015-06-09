@@ -32,7 +32,7 @@ You can use the command `/xis listplayers` or `/xis l` to show who's playing rig
 You can use the command `/xis topscores` or `/xis t` to show the all-time top scores for all players.
 
 ## XIS Practice
-You can use the command `/xis practice` or `/xis p` to go into point-less mode. You won't gain points or lose your island if you die. Your health will recover. To return to normal you will have to execute `/xis restart` which will restart your island.
+You can use the command `/xis practice` to go into point-less mode. You won't gain points or lose your island if you die. Your health will recover. To return to normal you will have to execute `/xis restart` which will restart your island.
 
 ## XIS Restart
 You can use the command `/xis restart` to restart your island from the beginning.
