@@ -7,3 +7,4 @@
 * Vary scores based upon block types
 * Add to score by completing challenges
 * Remember player top scores
+* Uses Zown to confine players inside a cage around their island
