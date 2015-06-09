@@ -1,7 +1,7 @@
 # XIS Player Quick Start Guide
 
 ## Game Objective:
-Achieve a Personal or Server High Score
+Achieve a Personal or Server High Score before you succumb to your inevitable fate 
 
 ## Key Game Mechanics:
 * 1 life
