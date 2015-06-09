@@ -37,7 +37,7 @@ Your first activities should include the following in some order:
   * A water source must be at least 3 blocks in length
   * An ice block goes on each end with a space in the middle
   * Breaking the ice blocks will create a water source block
-* Create a simple cobblestone generator(many examples online)
+* Create a simple cobblestone generator (many examples online)
   * Use the lava bucket from the watercourse turn in
   * You only get one lava, don’t mess it up! If you do, click the obsidian with an empty bucket to get your lava back
 * Create a work bench
