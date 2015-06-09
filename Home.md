@@ -17,3 +17,7 @@ and supports Minecraft 1.8.
 * [Setup](setup)
 * [Permissions and Commands](permissions and commands)
 * [Bugs and Enhancements](bugs and enhancements)
+
+-----
+
+* [Player Quickstart Guide](quickstart)
