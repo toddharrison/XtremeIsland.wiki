@@ -38,7 +38,7 @@ Your first activities should include the following in some order:
   * An ice block goes on each end with a space in the middle
   * Breaking the ice blocks will create a water source block
 * Create a simple cobblestone generator (many examples online)
-  * Use the lava bucket from the watercourse turn in
+  * Use the lava bucket from the water source turn in
   * You only get one lava, don’t mess it up! If you do, click the obsidian with an empty bucket to get your lava back
 * Create a work bench
 * Plant your melon for food
