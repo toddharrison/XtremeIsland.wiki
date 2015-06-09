@@ -21,7 +21,7 @@ Achieve a Personal or Server High Score
 * Practice Mode `/xis practice`
 * Restart Island `/xis restart`
 
-**NOTE: Home and Spawn are disabled**
+**NOTE: Home and Spawn are disabled, except for home in practice mode**
 
 ## Early Play Walk-through:
 
