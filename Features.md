@@ -8,3 +8,4 @@
 * Add to score by completing challenges
 * Remember player top scores
 * Uses Zown to confine players inside a cage around their island
+* Use empty bucket to restore obsidian to lava bucket
